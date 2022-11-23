@@ -1,4 +1,4 @@
-# Planet Machine Vision Data Catalogue
+# Data Catalogue
 
 ## Image data
 ### Imagery used to train the vision neural network - matrix of pixel values
