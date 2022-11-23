@@ -7,4 +7,4 @@
 
 # Class data
 ## Tabular data with desirable characteristic of planet 
-1. 
+1. [JPL Database of known planets](https://exoplanetarchive.ipac.caltech.edu/docs/data.html)
